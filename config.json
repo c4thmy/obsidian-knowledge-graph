@@ -1,0 +1,30 @@
+{
+  "api_key": "",
+  "doc_dir": "doc",
+  "batch_size": 5,
+  "delay": 1,
+  "categories": {
+    "技术": ["技术", "编程", "代码", "开发", "API", "算法", "数据库", "软件"],
+    "商业": ["商业", "管理", "营销", "策略", "市场", "金融", "投资"],
+    "研究": ["研究", "论文", "分析", "报告", "调研", "学术"],
+    "生活": ["生活", "健康", "旅游", "美食", "文化", "娱乐"]
+  },
+  "keywords_blacklist": [
+    "更多", "详情", "点击", "链接", "广告", "推广"
+  ],
+  "content_filters": {
+    "min_content_length": 100,
+    "max_content_length": 10000,
+    "remove_patterns": [
+      "©.*版权所有",
+      "转载请注明",
+      "更多精彩内容"
+    ]
+  },
+  "obsidian_template": {
+    "use_tags": true,
+    "use_links": true,
+    "include_source": true,
+    "include_timestamp": true
+  }
+}
